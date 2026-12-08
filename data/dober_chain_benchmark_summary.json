@@ -1,0 +1,311 @@
+{
+  "config": {
+    "trials_per_scenario": 30,
+    "seed": 42,
+    "chain_id": 1337,
+    "contract_address": "0xd3615f40d1e1967384a48b7627925Fc2c1a956a7"
+  },
+  "by_scenario": {
+    "benign_telemetry": {
+      "n_trials": 30,
+      "risk_score": {
+        "n": 30,
+        "mean": 30,
+        "std": 0.0,
+        "min": 30,
+        "max": 30
+      },
+      "mitigation_counts": {
+        "NONE": 30,
+        "THROTTLED": 0,
+        "BLOCKED": 0
+      },
+      "ml_latency_ms": {
+        "n": 30,
+        "mean": 147.9576,
+        "std": 4.3835,
+        "min": 141.6143,
+        "max": 158.3226
+      },
+      "mitigation_latency_ms": {
+        "n": 30,
+        "mean": 0.0293,
+        "std": 0.018,
+        "min": 0.0249,
+        "max": 0.1263
+      },
+      "chain_latency_ms": {
+        "n": 0
+      },
+      "gas_used": {
+        "n": 0
+      }
+    },
+    "mirai_udp_flood": {
+      "n_trials": 30,
+      "risk_score": {
+        "n": 30,
+        "mean": 54.1667,
+        "std": 1.3924,
+        "min": 51,
+        "max": 61
+      },
+      "mitigation_counts": {
+        "NONE": 0,
+        "THROTTLED": 30,
+        "BLOCKED": 0
+      },
+      "ml_latency_ms": {
+        "n": 30,
+        "mean": 126.8764,
+        "std": 2.0633,
+        "min": 123.0264,
+        "max": 131.0708
+      },
+      "mitigation_latency_ms": {
+        "n": 30,
+        "mean": 0.5609,
+        "std": 0.0971,
+        "min": 0.4265,
+        "max": 0.8293
+      },
+      "chain_latency_ms": {
+        "n": 30,
+        "mean": 236.3684,
+        "std": 24.8901,
+        "min": 204.6797,
+        "max": 307.9517
+      },
+      "gas_used": {
+        "n": 30,
+        "mean": 178073,
+        "std": 3069.9186,
+        "min": 177493,
+        "max": 194605
+      }
+    },
+    "gafgyt_tcp_flood": {
+      "n_trials": 30,
+      "risk_score": {
+        "n": 30,
+        "mean": 80.0667,
+        "std": 9.2157,
+        "min": 55,
+        "max": 100
+      },
+      "mitigation_counts": {
+        "NONE": 0,
+        "THROTTLED": 6,
+        "BLOCKED": 24
+      },
+      "ml_latency_ms": {
+        "n": 30,
+        "mean": 127.429,
+        "std": 3.2985,
+        "min": 115.8323,
+        "max": 131.0495
+      },
+      "mitigation_latency_ms": {
+        "n": 30,
+        "mean": 0.923,
+        "std": 0.3171,
+        "min": 0.3629,
+        "max": 1.5162
+      },
+      "chain_latency_ms": {
+        "n": 30,
+        "mean": 234.7876,
+        "std": 15.1179,
+        "min": 201.3643,
+        "max": 286.5536
+      },
+      "gas_used": {
+        "n": 30,
+        "mean": 177485,
+        "std": 9.4657,
+        "min": 177469,
+        "max": 177505
+      }
+    },
+    "c2_exfiltration": {
+      "n_trials": 30,
+      "risk_score": {
+        "n": 30,
+        "mean": 70.3667,
+        "std": 4.6725,
+        "min": 64,
+        "max": 84
+      },
+      "mitigation_counts": {
+        "NONE": 0,
+        "THROTTLED": 27,
+        "BLOCKED": 3
+      },
+      "ml_latency_ms": {
+        "n": 30,
+        "mean": 126.9975,
+        "std": 2.7294,
+        "min": 119.922,
+        "max": 132.8092
+      },
+      "mitigation_latency_ms": {
+        "n": 30,
+        "mean": 0.6162,
+        "std": 0.2382,
+        "min": 0.3505,
+        "max": 1.3047
+      },
+      "chain_latency_ms": {
+        "n": 30,
+        "mean": 239.5582,
+        "std": 15.5471,
+        "min": 205.4515,
+        "max": 281.9668
+      },
+      "gas_used": {
+        "n": 30,
+        "mean": 177501.8,
+        "std": 7.5472,
+        "min": 177481,
+        "max": 177505
+      }
+    },
+    "port_scan_recon": {
+      "n_trials": 30,
+      "risk_score": {
+        "n": 30,
+        "mean": 29.8333,
+        "std": 7.1278,
+        "min": 0,
+        "max": 55
+      },
+      "mitigation_counts": {
+        "NONE": 30,
+        "THROTTLED": 0,
+        "BLOCKED": 0
+      },
+      "ml_latency_ms": {
+        "n": 30,
+        "mean": 149.6545,
+        "std": 4.1585,
+        "min": 142.5434,
+        "max": 160.7423
+      },
+      "mitigation_latency_ms": {
+        "n": 30,
+        "mean": 0.03,
+        "std": 0.0174,
+        "min": 0.0244,
+        "max": 0.1176
+      },
+      "chain_latency_ms": {
+        "n": 0
+      },
+      "gas_used": {
+        "n": 0
+      }
+    },
+    "dicom_anomaly": {
+      "n_trials": 30,
+      "risk_score": {
+        "n": 30,
+        "mean": 44.8667,
+        "std": 2.2764,
+        "min": 43,
+        "max": 55
+      },
+      "mitigation_counts": {
+        "NONE": 29,
+        "THROTTLED": 1,
+        "BLOCKED": 0
+      },
+      "ml_latency_ms": {
+        "n": 30,
+        "mean": 126.1559,
+        "std": 3.3162,
+        "min": 113.2861,
+        "max": 130.5619
+      },
+      "mitigation_latency_ms": {
+        "n": 30,
+        "mean": 0.0531,
+        "std": 0.1013,
+        "min": 0.0261,
+        "max": 0.5728
+      },
+      "chain_latency_ms": {
+        "n": 1,
+        "mean": 226.3387,
+        "std": 0.0,
+        "min": 226.3387,
+        "max": 226.3387
+      },
+      "gas_used": {
+        "n": 1,
+        "mean": 177505,
+        "std": 0.0,
+        "min": 177505,
+        "max": 177505
+      }
+    }
+  },
+  "by_mitigation_mode": {
+    "THROTTLED": {
+      "n": 64,
+      "gas_used": {
+        "n": 64,
+        "mean": 177770.6875,
+        "std": 2120.9277,
+        "min": 177493,
+        "max": 194605
+      },
+      "chain_latency_ms": {
+        "n": 64,
+        "mean": 238.0068,
+        "std": 20.1678,
+        "min": 204.6797,
+        "max": 307.9517
+      }
+    },
+    "BLOCKED": {
+      "n": 27,
+      "gas_used": {
+        "n": 27,
+        "mean": 177480.5556,
+        "std": 2.2662,
+        "min": 177469,
+        "max": 177481
+      },
+      "chain_latency_ms": {
+        "n": 27,
+        "mean": 233.9009,
+        "std": 15.8775,
+        "min": 201.3643,
+        "max": 286.5536
+      }
+    }
+  },
+  "idempotency_test": {
+    "uid": "BENCH_mirai_udp_flood_0_10.0.0.10_45274",
+    "idempotency_skip_confirmed": true,
+    "recheck_latency_ms": 16.8766
+  },
+  "override_tests": [
+    {
+      "uid": "BENCH_gafgyt_tcp_flood_0_10.0.0.11_42098",
+      "mitigation_mode": "BLOCKED",
+      "gas_used": 163555,
+      "latency_ms": 150.4425,
+      "block_number": 93,
+      "second_override_reverted": true
+    },
+    {
+      "uid": "BENCH_mirai_udp_flood_0_10.0.0.10_45274",
+      "mitigation_mode": "THROTTLED",
+      "gas_used": 163579,
+      "latency_ms": 155.3701,
+      "block_number": 94,
+      "second_override_reverted": true
+    }
+  ]
+}
