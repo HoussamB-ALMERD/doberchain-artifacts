@@ -6,9 +6,9 @@ Artifacts that support the manuscript *DoberChain: a blockchain-audited zero-tru
 
 | Path | What it is |
 |---|---|
-| `contracts/DoberChainAudit.sol` | The `MedicalIoTAudit` audit-ledger contract (Solidity, compiled with solc 0.8.19, 200 optimizer runs) |
-| `scripts/deploy.py` | Compiles the contract with py-solc-x and deploys it to a local Ganache chain (chain ID 1337). Writes the address and ABI to `blockchain/contract_config.json`. |
-| `benchmark/benchmark_notary.py` | Benchmark harness: 6 scenarios × 30 trials, seed 42 |
+| `blockchain/DoberChainAudit.sol` | The `MedicalIoTAudit` audit-ledger contract (Solidity, compiled with solc 0.8.19, 200 optimizer runs) |
+| `blockchain/deploy.py` | Compiles the contract with py-solc-x and deploys it to a local Ganache chain (chain ID 1337). Writes the address and ABI to `blockchain/contract_config.json`. |
+| `blockchain/benchmark_notary.py` | Benchmark harness: 6 scenarios × 30 trials, seed 42 |
 | `data/dober_chain_benchmark.csv` | Raw results, one row per trial (180 rows): input features, model used, threat label, risk score, mitigation tier, ML/mitigation/chain latency, gas used, block number, transaction hash |
 | `data/dober_chain_benchmark_summary.json` | Per-scenario summary statistics (n, mean, standard deviation, min, max) computed from the CSV |
 | `training/synthetic_training_data.csv` | Synthetic training corpus: 300 flows (200 benign, 50 Mirai-like, 50 Gafgyt-like), generated with seed 42 |
@@ -33,8 +33,8 @@ The harness calls the gateway's production classifier, mitigation and audit hand
 ```bash
 pip install -r requirements.txt
 ganache --chain.chainId 1337 &          # Ganache v7.9.2
-python scripts/deploy.py                 # deploy MedicalIoTAudit
-python benchmark/benchmark_notary.py --trials 30 --seed 42
+python blockchain/deploy.py                 # deploy MedicalIoTAudit
+python blockchain/benchmark_notary.py --trials 30 --seed 42
 ```
 
 Because the seed is fixed and EVM gas costs are deterministic, risk scores, mitigation tiers and gas costs reproduce exactly. Latencies depend on the host. The paper's figures were measured on an Intel Core i5 with 8 GB RAM running Ubuntu 24.04.
@@ -49,4 +49,4 @@ python training/train_initial_model.py --generate-synthetic
 
 ## Licence
 
-Code (`contracts/`, `scripts/`, `benchmark/`, `training/*.py`) is under the MIT licence. Data and models (`data/`, `training/*.csv`, `models/`) are under CC BY 4.0. See `LICENSE`.
+Code (`blockchain/`, `training/*.py`) is under the MIT licence. Data and models (`data/`, `training/*.csv`, `models/`) are under CC BY 4.0. See `LICENSE`.

@@ -1,6 +1,6 @@
 This repository is released under two licences.
 
-1. Code: contracts/, scripts/, benchmark/ and training/*.py
+1. Code: blockchain/ and training/*.py
 
 MIT License
 
